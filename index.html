@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Revenue Recovery Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>AI Revenue Recovery Assistant</h1>
+      <p>Recover overdue revenue with smart prioritization and personalized reminders.</p>
+    </div>
+    <button id="demoBtn">Load Demo Data</button>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card"><span>Total Outstanding</span><strong id="outstanding">₹0</strong></div>
+      <div class="card"><span>Overdue Invoices</span><strong id="overdue">0</strong></div>
+      <div class="card"><span>High-Risk Customers</span><strong id="risk">0</strong></div>
+      <div class="card"><span>Recovery Potential</span><strong id="potential">₹0</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Invoice Recovery Dashboard</h2>
+          <p>Prioritize invoices using amount, overdue days and payment behavior.</p>
+        </div>
+        <button id="prioritizeBtn">AI Prioritize</button>
+      </div>
+
+      <div class="filters">
+        <input id="search" placeholder="Search customer or invoice...">
+        <select id="riskFilter">
+          <option value="All">All Risk Levels</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Invoice</th><th>Customer</th><th>Amount</th><th>Due Date</th>
+              <th>Days Late</th><th>Risk</th><th>AI Priority</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="invoiceBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>AI Follow-up Message</h2>
+      <p>Select an invoice to generate a personalized recovery message.</p>
+      <textarea id="message" rows="7" placeholder="Your AI-generated message will appear here..."></textarea>
+      <div class="actions">
+        <button id="copyBtn">Copy Message</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </section>
+
+    <section class="panel how">
+      <h2>How the solution works</h2>
+      <div class="steps">
+        <div><b>1. Detect</b><span>Find overdue invoices.</span></div>
+        <div><b>2. Predict</b><span>Estimate payment risk.</span></div>
+        <div><b>3. Prioritize</b><span>Rank recovery opportunities.</span></div>
+        <div><b>4. Recover</b><span>Generate polite, personalized reminders.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Prototype for Track 3: AI Revenue Recovery</footer>
+  <script src="script.js"></script>
+</body>
+</html>

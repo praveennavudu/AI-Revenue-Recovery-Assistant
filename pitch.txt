@@ -1,0 +1,31 @@
+5-MINUTE PITCH SCRIPT
+
+Hello everyone. Our project is AI Revenue Recovery Assistant, developed for Track 3: AI Revenue Recovery.
+
+THE PROBLEM
+Businesses may have thousands of invoices, and some customers pay late. When teams manually track these invoices, high-value overdue payments can be missed. This creates cash-flow problems and increases the time spent on follow-ups.
+
+OUR SOLUTION
+Our solution is a simple AI-powered assistant that helps businesses identify which overdue invoices deserve attention first. It analyzes invoice amount, overdue days and payment-risk indicators to create a recovery priority score.
+
+HOW IT WORKS
+First, the system detects overdue invoices.
+Second, it assigns a Low, Medium or High risk level.
+Third, it calculates a priority score so the collection team knows where to focus.
+Finally, it generates a personalized and professional payment reminder for the customer.
+
+DEMO
+Here we can see total outstanding amount, number of overdue invoices, high-risk customers and estimated recovery potential.
+When we click AI Prioritize, invoices are arranged according to recovery priority.
+For an individual invoice, we can click Generate and the system creates a customer-friendly payment reminder.
+
+BUSINESS VALUE
+The solution can reduce manual collection work, improve follow-up consistency, prioritize high-value opportunities and help businesses recover revenue faster.
+
+FUTURE SCOPE
+In the future, we can connect the system to accounting software, train a machine-learning model using historical payment behavior, integrate email and WhatsApp, and automate follow-up schedules.
+
+CONCLUSION
+AI Revenue Recovery Assistant turns invoice follow-up from a manual task into a data-driven recovery process. It helps businesses focus on the right customer, at the right time, with the right message.
+
+Thank you.
